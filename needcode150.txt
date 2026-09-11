@@ -1,0 +1,200 @@
+Phase 1 — Foundations
+
+Mostly Easy problems. Learn basic problem-solving patterns without being told the pattern.
+
+Two Sum
+Contains Duplicate
+Valid Anagram
+Valid Parentheses
+Best Time to Buy and Sell Stock
+Valid Palindrome
+Binary Search
+Reverse Linked List
+Maximum Depth of Binary Tree
+Climbing Stairs
+Invert Binary Tree
+Merge Two Sorted Lists
+Maximum Subarray
+Single Number
+Number of 1 Bits
+Missing Number
+Plus One
+Happy Number
+Balanced Binary Tree
+Same Tree
+Min Stack
+Diameter of Binary Tree
+Linked List Cycle
+Min Cost Climbing Stairs
+House Robber
+Product of Array Except Self
+Longest Common Prefix (if included in your specific NeetCode version, otherwise skip)
+
+
+
+
+Phase 2 — Easy → Medium Transition
+
+Now the problems become more interesting, but you should already have enough basic tools.
+
+Two Sum II – Input Array Is Sorted
+Group Anagrams
+Longest Substring Without Repeating Characters
+Search a 2D Matrix
+Find Minimum in Rotated Sorted Array
+Search in Rotated Sorted Array
+Kth Smallest Element in a BST
+Subtree of Another Tree
+Binary Tree Level Order Traversal
+Binary Tree Right Side View
+Count Good Nodes in Binary Tree
+Validate Binary Search Tree
+Lowest Common Ancestor of a Binary Search Tree
+Reorder List
+Remove Nth Node From End of List
+Add Two Numbers
+Find the Duplicate Number
+Linked List Cycle II
+Top K Frequent Elements
+Kth Largest Element in an Array
+Last Stone Weight
+K Closest Points to Origin
+Kth Largest Element in a Stream
+
+
+
+
+Phase 3 — Core Interview Patterns
+
+At this point, the problems are mixed deliberately. You should start asking:
+
+"What pattern does this problem require?"
+
+instead of:
+
+"Which category am I currently studying?"
+
+3Sum
+Container With Most Water
+Daily Temperatures
+Generate Parentheses
+Evaluate Reverse Polish Notation
+Car Fleet
+Koko Eating Bananas
+Longest Repeating Character Replacement
+Permutation in String
+House Robber II
+Palindromic Substrings
+Longest Palindromic Substring
+Decode Ways
+Coin Change
+Word Break
+Longest Increasing Subsequence
+Partition Equal Subset Sum
+Jump Game
+Rotate Image
+Spiral Matrix
+Set Matrix Zeroes
+Merge Intervals
+Non-overlapping Intervals
+Insert Interval
+Meeting Rooms
+Hand of Straights
+
+
+
+
+Phase 4 — Recursion, Trees and Graph Foundations
+
+The difficulty increases, but foundational versions still come before advanced variations.
+
+Subsets
+Permutations
+Combination Sum
+Letter Combinations of a Phone Number
+Word Search
+Palindrome Partitioning
+Number of Islands
+Max Area of Island
+Clone Graph
+Course Schedule
+Graph Valid Tree
+Number of Connected Components in an Undirected Graph
+Redundant Connection
+Rotting Oranges
+Pacific Atlantic Water Flow
+Surrounded Regions
+Kth Largest Element in a Stream
+Task Scheduler
+Merge K Sorted Lists
+Copy List With Random Pointer
+LRU Cache
+Time Based Key-Value Store
+Implement Trie (Prefix Tree)
+Design Add and Search Words Data Structure
+
+
+
+
+Phase 5 — Strong Medium Problems
+
+These require combining patterns or recognizing more subtle approaches.
+
+Combination Sum II
+Subsets II
+N-Queens
+Word Search II
+Course Schedule II
+Reconstruct Itinerary
+Network Delay Time
+Cheapest Flights Within K Stops
+Min Cost to Connect All Points
+Swim in Rising Water
+Unique Paths
+Longest Common Subsequence
+Coin Change II
+Target Sum
+Interleaving String
+Best Time to Buy and Sell Stock With Cooldown
+Maximum Product Subarray
+Jump Game II
+Gas Station
+Partition Labels
+Merge Triplets to Form Target Triplet
+Valid Parenthesis String
+Multiply Strings
+Pow(x, n)
+Detect Squares
+
+
+
+
+Phase 6 — Advanced Problems
+
+These problems require stronger pattern recognition and should generally be attempted only after the previous phases.
+
+Trapping Rain Water
+Sliding Window Maximum
+Minimum Window Substring
+Largest Rectangle in Histogram
+Median of Two Sorted Arrays
+Reverse Nodes in K-Group
+Serialize and Deserialize Binary Tree
+Construct Binary Tree From Preorder and Inorder Traversal
+Binary Tree Maximum Path Sum
+Find Median From Data Stream
+Design Twitter
+Word Ladder
+Alien Dictionary
+Longest Increasing Path in a Matrix
+Distinct Subsequences
+Edit Distance
+Burst Balloons
+Regular Expression Matching
+Minimum Interval to Include Each Query
+Walls and Gates / Islands and Treasure
+Sum of Two Integers
+Reverse Bits
+Counting Bits
+Reverse Integer
+Valid Sudoku
